@@ -10,3 +10,4 @@ paths:
   model: "models/random_forest.pkl"
   metrics_train: "metrics/train_metrics.json"
   metrics_eval: "metrics/eval_metrics.json"
+
