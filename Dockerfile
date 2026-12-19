@@ -24,3 +24,5 @@ RUN dvc config --local core.no_scm true
 
 # Par défaut : récupérer les données depuis B2 puis reproduire le pipeline
 CMD ["sh", "-c", "dvc pull && dvc repro"]
+
+LABEL org.opencontainers.image.source=https://github.com/KaoutharBenchekh/ex4_ml_dvc_iris_mlops
